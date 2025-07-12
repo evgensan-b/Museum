@@ -182,7 +182,33 @@ position: relative;
   font-size: 18px;
   font-weight: 200;
   padding-top: 10px;
-  /* padding-bottom: 15px; */
+}
+
+.explore {
+  display: flex;
+  gap: 60px;
+}
+
+.explore-text {
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 38.5px;
+  letter-spacing: 0.18px;
+  color: #fff;
+  padding-top: 25px;
+}
+
+.explore-text_first_paragraph {
+  padding-top: 103px;
+}
+
+.explore-text_accent {
+  color: #9D8665;
+}
+
+.explore-image {
+  height: 715px;
+  width: 720px;
 }
 
 .video-section {
