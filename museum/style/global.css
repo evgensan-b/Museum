@@ -37,3 +37,7 @@ img {
 button {
   font: inherit;
 }
+
+fieldset {
+  border: 0;
+}
