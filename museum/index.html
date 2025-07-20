@@ -12,9 +12,9 @@
 <body>
 <header class="header">
   <div class="container header-container">
-    <a class="header_link" href="#0">
-      <div class="header_logo"></div>
-      <h1 class="header_title">Louvre</h1>
+    <a class="link" href="#0">
+      <div class="logo"></div>
+      <h1 class="title">Louvre</h1>
     </a>
     <nav>
       <ul class="header_links-list">
@@ -53,7 +53,7 @@
       <h2 class="section-title title-underline">Virtual tour</h2>
       <ul class="card-list">
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.8606882,2.3356791,3a,90y,328.36h,87.55t/data=!3m7!1e1!3m5!1sAF1QipMZ9YgnArbwEIbTDANeSQYFu9gNqpW_2Sv8FBvY!2e10!3e12!7i4352!8i1815" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-3.jpg" alt="golden bas-relief">
             <h3 class="card-title card-title_underline">Royal Palace</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -61,7 +61,7 @@
           </a>
         </li>
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.8563254,2.3352706,3a,75y,90t/data=!3m7!1e1!3m5!1sAF1QipNRj_CwP4coDMYdCHj6qHeBeJpI2VxU5BUsOX4F!2e10!3e12!7i11000!8i5500" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-2.jpg" alt="two girls sit against the backdrop of famous paintings with their backs to the viewer">
             <h3 class="card-title card-title_underline">Denon Wing</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -69,7 +69,7 @@
           </a>
         </li>
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.8601723,2.3395439,3a,88.4y,322.04h,84.25t/data=!3m7!1e1!3m5!1sAF1QipNMZGQuEA-pAUvIG_eP_2f3gWTKZEJ6XLVJ-Pgb!2e10!3e12!7i10240!8i5120" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-1.jpg" alt="famous Colonnade Perrault">
             <h3 class="card-title card-title_underline">Colonnade Perrault</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -77,7 +77,7 @@
           </a>
         </li>
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.860183,2.3356156,3a,90y,177.69h,95.61t/data=!3m7!1e1!3m5!1sAF1QipP7uFZnTITRe-7AEVAgHAfqiCL-03gvBHcYWgF3!2e10!3e12!7i5472!8i2736" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-5.jpg" alt="sculpture of a woman's head">
             <h3 class="card-title card-title_underline">Greek hall</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -85,7 +85,7 @@
           </a>
         </li>
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.8598788,2.3355157,3a,82.2y,7.53h,94t/data=!3m7!1e1!3m5!1sAF1QipO1wkUUbyzpPjj-OR0mR5etZJT-xl-40XK8rDQ3!2e10!3e12!7i10240!8i5120" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-7.jpg" alt="corner of the painting mona lisa">
             <h3 class="card-title card-title_underline">Mona Lisa</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -93,7 +93,7 @@
           </a>
         </li>
         <li class="card-list_item">
-          <a class="card-list_link">
+          <a class="card-list_link" href="https://www.google.com/maps/@48.8563254,2.3352706,3a,90y,21.26h,79.91t/data=!3m7!1e1!3m5!1sAF1QipPpGAowYatVyk3MMGnZAaQkYm2EUk-Dlca06SS5!2e10!3e12!7i11304!8i5652" target="_blank">
             <img class="card-image" src="./assets/img/Rectangle-6.jpg" alt="painting by Preti, Mattia with angels flying to people">
             <h3 class="card-title card-title_underline">Night Palace</h3>
             <p class="card-text_tour">360° Virtual Tour</p>
@@ -223,26 +223,34 @@
         <form class="tickets-form">
           <fieldset class="fieldset">
             <h4 class="tickets-title">Ticket Type</h4>
-            <div>
-              <input type="radio" name="ticket_type" checked="checked" id="permanent_exhibition">
-              <label class="ticket_type-text" for="permanent_exhibition">Permanent exhibition</label>
-            </div>
-            <div>
-              <input type="radio" name="ticket_type" id="temporary_exhibition">
-              <label class="ticket_type-text" for="temporary_exhibition">Temporary exhibition</label>
-            </div>
-            <div>
-              <input type="radio" name="ticket_type" id="combined_admission">
-              <label class="ticket_type-text" for="combined_admission">Combined Admission</label>
-            </div>
-          </fieldset>
-          <fieldset class="fieldset">
-            <h4 class="tickets-title">Amount</h4>
-            <label>Basic 18+
-              <button type="button" onclick="this.nextElementSibling.stepDown()">-</button>
-              <input type="number" min="0" max="20" value="1" readonly class="number">
-              <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
+            <label class="label-radio">
+              <input type="radio" name="ticket_type" checked="checked">Permanent exhibition
             </label>
+            <label class="label-radio">
+              <input type="radio" name="ticket_type">Temporary exhibition
+            </label>
+            <label class="label-radio">
+              <input type="radio" name="ticket_type">Combined Admission
+            </label> 
+          </fieldset>
+          <fieldset class="fieldset fieldset-amount">
+            <h4 class="tickets-title amount-title">Amount</h4>
+            <label class="label-number">Basic 18+
+              <div class="container-number">
+                <button type="button" onclick="this.nextElementSibling.stepDown()">-</button>
+                <input type="number" min="0" max="4" value="1" readonly>
+                <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
+              </div>
+            </label>
+            <label class="label-number">Senior 65+
+              <div class="container-number">
+                <button type="button" onclick="this.nextElementSibling.stepDown()">-</button>
+                <input type="number" min="0" max="4" value="1" readonly>
+                <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
+              </div>
+            </label>
+            <h4 class="total-title">Total €220</h4>
+            <button class="button-tickets">Buy Now</button>
           </fieldset>
         </form>
       </div>

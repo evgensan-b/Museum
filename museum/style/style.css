@@ -12,7 +12,7 @@
   justify-content: space-between;
   align-items: center;
   background-color: #030303;
-  height: 150px;
+  padding: 52px 0 58px;
 }
 
 .link {
@@ -20,7 +20,6 @@
   justify-content: center;
   gap: 25px;
   padding-top: 9px;
-
 }
 
 .logo {
@@ -44,6 +43,7 @@
   align-items: center;
   gap: 56px;
   list-style: none;
+  padding-top: 7px;
 }
 
 .links-list-item {
@@ -52,6 +52,10 @@
   font-weight: 200;
   letter-spacing: 2px;
   color: #fff;
+}
+
+.links-list-item:hover {
+  color: #9D8665;
 }
 
 .item-none-decoration {
@@ -113,7 +117,10 @@
   background-color: #710707;
   border-radius: 10px;
   padding: 25px 64px;
+}
 
+.welcome-button:hover {
+  background-color: #9D8665;
 }
 
 .title-underline {
@@ -141,8 +148,13 @@ position: relative;
   list-style: none;
 }
 
+.card-list_item:hover .card-title_underline::after {
+  width: 100%;
+}
+
 .card-list_link {
   display: block;
+  text-decoration: none;
 }
 
 .card-image {
@@ -247,7 +259,6 @@ position: relative;
   gap: 24px 36px;
   padding-top: 75px;
   box-sizing: border-box;
-
 }
 
 .gallery-list_item {
@@ -343,12 +354,11 @@ position: relative;
   display: block;
   height: 550px;
   width: 720px;
-
 }
 
 .tickets-form {
   display: flex;
-  gap: 327px;
+  gap: 232px;
 }
 
 .fieldset {
@@ -359,18 +369,96 @@ position: relative;
   color: #000;
   font-weight: 700;
   font-size: 28px;
+  margin-bottom: 52px;
 }
 
-.ticket_type-text {
+.label-radio {
+  display: block;
   font-size: 22px;
-  font-weight: 300px;
+  font-weight: 300;
+  padding-right: 3px;
 }
 
-/* .number {
-  all: unset;
+.label-radio:not(:last-child) {
+  margin-bottom: 25px;
+}
+
+input[type='radio'] {
+  width: 17px;
+  height: 17px;
+  accent-color: #000;
+  margin-right: 25px;
+  margin-left: 0;
+  padding-right: 5px;
+}
+
+.fieldset-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin-right: 0;
+}
+
+.amount-title {
+  margin-bottom: 28px;
+}
+
+.label-number {
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 100%;
+}
+
+.container-number {
+  border: 3px solid #000;
   width: 150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  margin-bottom: 13px;
+}
+
+button[type='button'] {
+  border: none;
+  background-color: transparent;
+  width: 18px;
+  height: 38px;
+  cursor: pointer;
+}
+
+input[type='number'] {
+  border: none;
   text-align: center;
-} */
+  font-size: 22px;
+  font-weight: 300;
+  margin: 0 30px;
+}
+
+.total-title {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 1.65px;
+  margin-top: 38px;
+}
+
+.button-tickets {
+  color: #fff;
+  background-color: #000;
+  padding: 10px 36px;
+  font-weight: 300;
+  font-size: 22px;
+  letter-spacing: 2px;
+  border-radius: 2px;
+  margin-top: 60px;
+  cursor: pointer;
+}
+
+.button-tickets:hover {
+  color: #000;
+  background-color: #9D8665;
+  border-color: #9D8665;
+}
 
 .parallax {
   width: 100%;
@@ -470,8 +558,18 @@ position: relative;
   padding: 11px;
 }
 
+.social-item:hover {
+  border-color: #9D8665;
+}
+
 .youtube {
   background-image: url(../assets/svg/youtube.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.youtube:hover {
+  background-image: url(../assets/svg/youtube_gold.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
@@ -482,8 +580,20 @@ position: relative;
   background-position: center;
 }
 
+.instagram:hover {
+  background-image: url(../assets/svg/instagram_gold.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
 .facebook {
   background-image: url(../assets/svg/facebook.svg);
+  background-repeat: no-repeat;
+  background-position: center; 
+}
+
+.facebook:hover {
+  background-image: url(../assets/svg/facebook_gold.svg);
   background-repeat: no-repeat;
   background-position: center; 
 }
@@ -494,10 +604,22 @@ position: relative;
   background-position: center; 
 }
 
+.twitter:hover {
+  background-image: url(../assets/svg/twitter_gold.svg);
+  background-repeat: no-repeat;
+  background-position: center; 
+}
+
 .pinterest {
   background-image: url(../assets/svg/pinterest.svg);
   background-repeat: no-repeat;
   background-position: center; 
+}
+
+.pinterest:hover {
+  background-image: url(../assets/svg/pinterest_gold.svg);
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 .social-link {
@@ -510,7 +632,6 @@ position: relative;
   display: flex;
   justify-content: space-between;
   padding-bottom: 52px;
-
 }
 
 .footer-text {
@@ -519,7 +640,6 @@ position: relative;
   font-size: 22px;
   line-height: 22px;
   letter-spacing: 2px;
-
 }
 
 .footer-text_centre {
