@@ -44,7 +44,7 @@
   </div>
 </header>
 <main>
-  <section class="section section-dark welcome">
+  <section class="section section-dark welcome" id="welcome">
     <div class="container welcome-img">
       <h2 class="section-title section-title_for_dark section-welcome">Welcome<br>to the Louvre</h2>
       <p class="welcome-text">From the castle to the museum</p>
@@ -262,7 +262,7 @@
         src="./assets/img/Buy_tickets_img.png" 
         alt="Venus presenting Aeneas with armor made by Vulcan">
         <form class="tickets-form">
-          <fieldset class="fieldset">
+          <fieldset class="fieldset fieldset-ticket_type">
             <h4 class="tickets-title">Ticket Type</h4>
             <label class="label-radio">
               <input type="radio" name="ticket_type" checked="checked">Permanent exhibition
@@ -290,7 +290,7 @@
                 <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
               </div>
             </label>
-            <h4 class="total-title">Total €220</h4>
+            <h4 class="total-title">Total €<span class="total-between"></span>220</h4>
             <button class="button-tickets">Buy Now</button>
           </fieldset>
         </form>

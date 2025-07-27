@@ -23,8 +23,12 @@ body .header-container {
   display: none;
 }
 
+#welcome {
+  padding-bottom: 2px;
+}
+
 #visiting {
-  padding: 55px 0;
+  padding: 53px 0 58px
 }
 
 section .welcome-img {
@@ -155,7 +159,7 @@ section .title-underline::after {
 }
 
 #explore {
-  padding: 55px 0;
+  padding: 53px 0 59px;
 }
 
 section .explore {
@@ -188,7 +192,7 @@ div .explore-image {
 }
 
 #video {
-  padding: 55px 0;
+  padding: 50px 0 55px;
 }
 
 div .video-text {
@@ -254,4 +258,59 @@ div .video-list {
 li .video-slider {
   width: 300px;
   height: 170px;
+}
+
+#gallery {
+  display: none;
+}
+
+#tickets {
+  padding: 55px 0 60px;
+}
+
+div .tickets-container {
+  padding-top: 74px;
+  gap: 78px;
+  justify-content: inherit;
+  align-items: start;
+}
+
+div .tickets-image {
+  width: 700px;
+  height: 440px;
+  object-fit: cover;
+}
+
+form .fieldset-ticket_type {
+  display: none;
+}
+
+div .container-number {
+  width: 175px;
+  margin-top: 11px;
+  margin-bottom: 32px;
+}
+
+form .fieldset-amount {
+  align-items: start;
+}
+
+fieldset .amount-title {
+  margin-bottom: 32px;
+}
+
+fieldset .total-title {
+  margin-top: -7px;
+}
+
+fieldset .button-tickets {
+  margin-top: 69px;
+}
+
+fieldset input[type='number'] {
+  margin: 0 36px;
+}
+
+fieldset .total-between {
+  padding-right: 16px;
 }
