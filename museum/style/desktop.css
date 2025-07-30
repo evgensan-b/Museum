@@ -19,7 +19,7 @@ body .header-container {
   margin-top: 8px;
 }
 
-.links-list-item {
+.header_links-list .links-list-item {
   display: none;
 }
 
@@ -115,7 +115,7 @@ section .welcome-slider-arrows {
 }
 
 section .title-underline::after {
-  bottom: -15px;
+  bottom: -14px;
 }
 
 .container .card-list {
@@ -164,6 +164,11 @@ section .title-underline::after {
 
 section .explore {
   flex-direction: column;
+  gap: 42px;
+}
+
+div .explore-text_container {
+  max-width: 100%;
 }
 
 div .explore-text {
@@ -184,15 +189,12 @@ div .explore-text_last_paragraph {
   display: none;
 }
 
-div .explore-image {
-  height: 700px;
-  width: 720px;
-  margin: 0 auto;
-  object-fit: contain;
+div .explore-image_container {
+  align-self: center;
 }
 
 #video {
-  padding: 50px 0 55px;
+  padding: 50px 0 40px;
 }
 
 div .video-text {
@@ -200,7 +202,7 @@ div .video-text {
 }
 
 div .video-container {
-  padding-bottom: 34px;
+  padding-bottom: 35px;
 }
 
 div .video-main {
@@ -210,7 +212,8 @@ div .video-main {
 }
 
 div .video-range {
-  padding: 9px 33px 12px;
+  padding: 12px 33px;
+  margin-bottom: 21px;
 } 
 
 div .button-play {
@@ -225,6 +228,7 @@ div .button-play {
 div .video-progress {
   width: 564px;
   height: 5px;
+  background: linear-gradient(to right, #710707 0%, #710707 40%, #C4C4C4 40%, #C4C4C4 100%);
 }
 
 div .button-volume {
@@ -252,16 +256,22 @@ div .button-full-screen {
 }
 
 div .video-list {
-  padding-bottom: 54px;
+  padding-bottom: 18px;
 }
 
-li .video-slider {
+li .video_addional {
   width: 300px;
   height: 170px;
+  object-fit: contain;
 }
 
 #gallery {
-  display: none;
+  padding-top: 54px;
+}
+
+div .gallery-container {
+  height: 1265px;
+  margin-top: 51px;
 }
 
 #tickets {
@@ -313,4 +323,57 @@ fieldset input[type='number'] {
 
 fieldset .total-between {
   padding-right: 16px;
+}
+
+#contacts {
+  padding-top: 53px;
+  padding-bottom: 32px;
+}
+
+div .contacts-container {
+  margin-top: 44px;
+  padding: 30px 0 30px;
+}
+
+div .contacts-title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 119%;
+  padding-bottom: 11px;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+div .contacts-text {
+  font-size: 20px;
+  padding-bottom: 18px;
+}
+
+div .contacts-image {
+  width: 694px;
+  height: 454px;
+}
+
+div .footer-container {
+  padding: 53px 0 76px;
+}
+
+div .links-icon {
+  display: flex;
+  gap: 96px;
+  align-items: end;
+  padding-top: 11px;
+}
+
+div .nav-container {
+  column-count: 2;
+  column-gap: 105px;
+}
+
+div .footer-social_list {
+  padding-bottom: 27px;
+}
+
+div .footer-links_list_item {
+  padding-bottom: 27px;
 }
