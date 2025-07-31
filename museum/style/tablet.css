@@ -1,5 +1,119 @@
-@media (768px <= width < 1024px) {
-  .container {
-    width: 728px;
+.container {
+  width: 728px;
+}
+
+body .header-container {
+  padding-block-start: 35px;
+  padding-block-end: 30px;
+  padding-inline: 0;
+}
+
+@media (max-width: 1024px) {
+  .menu {
+  background-image: url(/assets/svg/burger_menu-closed.svg);
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 32px;
+  height: 18px;
   }
+
+  .header_links-list .links-list-item {
+    display: none;
+  }
+}
+
+section .welcome-img {
+  background-size: 728px 546px;
+  background-position: center 220px;
+}
+
+section .section-title {
+  font-size: 40px;
+  line-height: 60px;
+  text-align: center;
+}
+
+section .section-title_for_dark {
+  color: #fff;
+}
+
+section .section-welcome {
+  padding-top: 4px;
+}
+
+section .welcome-text {
+  padding: 25px 0 68px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: #fff;
+  text-align: center;
+}
+
+section .welcome-button {
+  display: none;
+}
+
+section .container-welcome-slider {
+  padding: 29px 0;
+  max-width: 400px;
+  margin: 526px auto 0;
+}
+
+section .welcome-slider-text {
+  font-size: 20px;
+  line-height: 40px;
+}
+
+section .welcome-slider {
+  padding-right: 0;
+}
+
+section .welcome-slider svg {
+  width: 12px;
+  height: 12px;
+}
+
+#visiting {
+  padding-top: 40px;
+  padding-bottom: 14px;
+}
+
+#visiting .section-title {
+  text-align: inherit;
+}
+
+section .title-underline::after {
+  bottom: -23px;
+}
+
+.container .card-list {
+  justify-content: space-between;
+  row-gap: 40px;
+  padding: 64px 54px 64px 54px;
+}
+
+.card-list .card-image {
+  height: 180px;
+  width: 280px;
+}
+
+.card-list .card-title {
+  font-size: 22px;
+  letter-spacing: 3px;
+}
+
+.card-list .card-title_underline::after {
+  width: 150px;
+}
+
+.card-list .card-text_tour {
+  font-size: 18px;
+  padding-top: 21px;
+}
+
+.card-list .card-text_panorama {
+  font-size: 16px;
+  padding-top: 12px;
 }
