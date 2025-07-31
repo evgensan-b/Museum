@@ -610,6 +610,8 @@ input[type='number'] {
   background-image: url(../assets/img/parallax.jpg);
   background-size: cover;
   background-attachment: fixed;
+  object-fit: cover;
+  overflow: hidden;
 }
 
 .section-contacts {
