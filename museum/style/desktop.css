@@ -267,6 +267,10 @@ li .video_addional {
   object-fit: contain;
 }
 
+.item-active svg cirkle {
+  fill: #000;
+}
+
 #gallery {
   padding-top: 54px;
 }

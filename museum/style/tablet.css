@@ -117,3 +117,211 @@ section .title-underline::after {
   font-size: 16px;
   padding-top: 12px;
 }
+
+#explore {
+  padding: 40px 0 44px;
+}
+
+section .explore {
+  flex-direction: column;
+  gap: 42px;
+}
+
+#explore .section-title {
+  text-align: inherit;
+}
+
+div .explore-text_container {
+  max-width: 100%;
+}
+
+div .explore-text {
+  display: none;
+}
+
+div .explore-image_container {
+  width: 728px;
+  height: 705px;
+  top: 21px;
+}
+
+div .explore-image {
+  background-size: 728px 100%;
+}
+
+div.explore-image_container::before {
+  left: 60.5%;
+}
+
+div .explore-image_container::after {
+  top: 51.5%;
+  left: 60.5%;
+}
+
+#video {
+  padding: 39px 0 68px;
+}
+
+div .video-text {
+  display: none;
+}
+
+div .video-container {
+  padding-bottom: 19px;
+}
+
+div .video-main {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+div .video-range {
+  padding: 14px 24px 7px;
+  margin-bottom: 3px;
+  position: relative;
+}
+
+div .button-play {
+  padding-right: 29px;
+}
+
+.button-play svg {
+  width: 23px;
+  height: 29px;
+}
+
+div .video-progress {
+  position: absolute;
+  top: -4px;
+  left: -2px;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(to right, #710707 0%, #710707 40%, #C4C4C4 40%, #C4C4C4 100%);
+}
+
+div .button-volume {
+  padding-left: 6px;
+  padding-right: 35px;
+}
+
+.button-volume svg {
+  width: 27px;
+  height: 21px;
+}
+
+div .volume-progress {
+  width: 486px;
+  height: 5px;
+}
+
+div .button-full-screen {
+  padding-left: 31px;
+}
+
+.button-full-screen svg {
+  width: 27px;
+  height: 27px;
+}
+
+div .video-list {
+  padding-bottom: 5px;
+  gap: 20px;
+  overflow: hidden;
+}
+
+li .video_addional {
+  width: 354px;
+  height: 199px;
+  object-fit: contain;
+}
+
+div .video-list-slider {
+  gap: 6px;
+  padding: 7px 0 7px;
+}
+
+.item-active svg cirkle {
+  fill: #000;
+}
+
+#gallery {
+  padding: 40px 0 44px;
+}
+
+#gallery .section-title {
+  text-align: inherit;
+}
+
+div .gallery-container {
+  height: 1036px;
+  margin-top: 40px;
+}
+
+div .gallery-list {
+  column-count: 2;
+  column-gap: 23px;
+}
+
+div .no-shift {
+  padding-top: 0;
+}
+
+#tickets {
+  padding: 40px 0 41px;
+}
+
+#tickets .section-title {
+  text-align: inherit;
+}
+
+div .tickets-container {
+  padding-top: 63px;
+  gap: 58px;
+  justify-content: inherit;
+  align-items: start;
+}
+
+div .tickets-image {
+  width: 444px;
+  height: 340px;
+  object-fit: cover;
+}
+
+form .fieldset-ticket_type {
+  display: none;
+}
+
+div .container-number {
+  width: 175px;
+  margin-top: 11px;
+  margin-bottom: 28px;
+}
+
+form .fieldset-amount {
+  align-items: start;
+}
+
+fieldset .amount-title {
+  margin-bottom: 41px;
+}
+
+fieldset .total-title {
+  margin-top: 11px;
+}
+
+fieldset .button-tickets {
+  margin-top: 40px;
+}
+
+fieldset input[type='number'] {
+  margin: 0 36px;
+}
+
+fieldset .total-between {
+  padding-right: 16px;
+}
+
+main .parallax {
+  height: 300px;
+}
