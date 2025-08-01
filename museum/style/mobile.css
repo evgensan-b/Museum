@@ -374,12 +374,12 @@ fieldset input[type='number'] {
 
 fieldset .total-title {
   font-size: 16px;
-  letter-spacing: -1.65px;
+  letter-spacing: 0.1px;
   margin-top: 19px;
 }
 
 fieldset .total-between {
-  padding-right: 16px;
+  padding-right: 4px;
 }
 
 fieldset .button-tickets {

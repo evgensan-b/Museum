@@ -563,7 +563,9 @@ input[type='radio'] {
   width: 150px;
   height: 50px;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5px;
   margin-top: 16px;
   margin-bottom: 13px;
 }
@@ -571,8 +573,10 @@ input[type='radio'] {
 button[type='button'] {
   border: none;
   background-color: transparent;
-  width: 18px;
-  height: 38px;
+  width: 30px;
+  height: 30px;
+  font-size: 32px;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -581,7 +585,6 @@ input[type='number'] {
   text-align: center;
   font-size: 22px;
   font-weight: 300;
-  margin: 0 30px;
 }
 
 .total-title {
@@ -613,9 +616,10 @@ input[type='number'] {
   width: 100%;
   height: 400px;
   background-image: url(../assets/img/parallax.jpg);
+  background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
-  object-fit: cover;
+  background-position: center;
   overflow: hidden;
 }
 

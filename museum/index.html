@@ -6,7 +6,7 @@
 <title>museum</title>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="style/global.css">
-<link rel="stylesheet" media="(420px <= width < 768px)" href="style/mobile.css">
+<link rel="stylesheet" media="(width < 768px)" href="style/mobile.css">
 <link rel="stylesheet" media="(768px <= width < 1024px)" href="style/tablet.css">
 <link rel="stylesheet" media="(1024px <= width < 1920px)" href="style/desktop.css">
 <link rel="stylesheet" href="style/style.css">
@@ -272,14 +272,14 @@
             <h4 class="tickets-title amount-title">Amount</h4>
             <label class="label-number">Basic 18+
               <div class="container-number">
-                <button type="button" onclick="this.nextElementSibling.stepDown()">-</button>
+                <button type="button" onclick="this.nextElementSibling.stepDown()">–</button>
                 <input type="number" min="0" max="4" value="1" readonly>
                 <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
               </div>
             </label>
             <label class="label-number">Senior 65+
               <div class="container-number">
-                <button type="button" onclick="this.nextElementSibling.stepDown()">-</button>
+                <button type="button" onclick="this.nextElementSibling.stepDown()">–</button>
                 <input type="number" min="0" max="4" value="1" readonly>
                 <button type="button" onclick="this.previousElementSibling.stepUp()">+</button>
               </div>
