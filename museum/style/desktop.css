@@ -1,0 +1,385 @@
+.container {
+  width: 984px;
+}
+
+body .header-container {
+  padding-block-start: 41px;
+  padding-block-end: 49px;
+  padding-inline: 0;
+}
+
+@media (max-width: 1024px) {
+  .menu {
+  background-image: url(/assets/svg/burger_menu-closed.svg);
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 32px;
+  height: 18px;
+  margin-top: 8px;
+  }
+
+  .header_links-list .links-list-item {
+    display: none;
+  }
+}
+
+#welcome {
+  padding-bottom: 2px;
+}
+
+#visiting {
+  padding: 53px 0 58px
+}
+
+section .welcome-img {
+  background-image: url("../assets/img/1.png");
+  background-repeat: no-repeat;
+  background-size: 700px 525px;
+  background-position: right top;
+}
+
+section .section-title {
+  font-family: 'Forum', sans-serif;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 90px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #9D8665;
+}
+
+section .section-title_for_dark {
+  color: #fff;
+}
+
+section .section-welcome {
+  padding-top: 50px;
+}
+
+section .welcome-text {
+  padding: 25px 0 68px;
+  font-weight: 300;
+  font-size: 24px;
+  letter-spacing: 2.1px;
+  color: #fff;
+}
+
+section .welcome-button {
+  font-size: 20px;
+  font-weight: 300;
+  letter-spacing: 2.2px;
+  color: #fff;
+  text-decoration: none;
+  background-color: #710707;
+  border-radius: 10px;
+  padding: 18px 44px;
+}
+
+section .container-welcome-slider {
+  display: flex;
+  justify-content: space-between;
+  background-color: #000;
+  align-items: center;
+  padding: 39px;
+  padding-right: 74px;
+  padding-left: 224px;
+  margin-top: 90px;
+  max-width: 700px;
+  margin-left: auto;
+}
+
+section .welcome-slider-text {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 40px;
+  text-transform: uppercase;
+  color: #fff;
+  word-spacing: 6px;
+}
+
+section .welcome-slider {
+  display: flex;
+  gap: 25px;
+  padding-right: 2px;
+}
+
+section .welcome-slider svg {
+  width: 12px;
+  height: 12px;
+}
+
+section .welcome-slider-arrows {
+  display: flex;
+  gap: 20px;
+}
+
+section .title-underline::after {
+  bottom: -14px;
+}
+
+.container .card-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 58px;
+  padding-top: 75px;
+  padding-left: 108px;
+  padding-right: 108px;
+}
+
+.card-list .card-image {
+  height: 215px;
+  width: 330px;
+}
+
+.card-list .card-title {
+  font-family: 'Forum', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding-top: 21px;
+}
+
+.card-list .card-title_underline::after {
+  width: 150px;
+}
+
+.card-list .card-text_tour {
+  font-size: 20px;
+  font-weight: 200;
+  padding-top: 21px;
+}
+
+.card-list .card-text_panorama {
+  font-size: 16px;
+  font-weight: 200;
+  padding-top: 12px;
+}
+
+#explore {
+  padding: 53px 0 59px;
+}
+
+section .explore {
+  flex-direction: column;
+  gap: 42px;
+}
+
+div .explore-text_container {
+  max-width: 100%;
+}
+
+div .explore-text {
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 37px;
+  letter-spacing: 0.15px;
+  color: #fff;
+  padding-top: 0;
+}
+
+div .explore-text_first_paragraph {
+  padding-top: 76px;
+  max-width: 100%;
+}
+
+div .explore-text_last_paragraph {
+  display: none;
+}
+
+div .explore-image_container {
+  align-self: center;
+}
+
+#video {
+  padding: 50px 0 40px;
+}
+
+div .video-text {
+  display: none;
+}
+
+div .video-container {
+  padding-bottom: 35px;
+}
+
+div .video-main {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+div .video-range {
+  padding: 12px 33px;
+  margin-bottom: 21px;
+} 
+
+div .button-play {
+  padding-right: 29px;
+}
+
+.button-play svg {
+  width: 23px;
+  height: 30px;
+}
+
+div .video-progress {
+  width: 564px;
+  height: 5px;
+  background: linear-gradient(to right, #710707 0%, #710707 40%, #C4C4C4 40%, #C4C4C4 100%);
+}
+
+div .button-volume {
+  padding-left: 30px;
+  padding-right: 25px;
+}
+
+.button-volume svg {
+  width: 26px;
+  height: 20px;
+}
+
+div .volume-progress {
+  width: 143px;
+  height: 5px;
+}
+
+div .button-full-screen {
+  padding-left: 31px;
+}
+
+.button-full-screen svg {
+  width: 26px;
+  height: 26px;
+}
+
+div .video-list {
+  padding-bottom: 18px;
+}
+
+li .video_addional {
+  width: 300px;
+  height: 170px;
+  object-fit: contain;
+}
+
+.item-active svg cirkle {
+  fill: #000;
+}
+
+#gallery {
+  padding-top: 54px;
+}
+
+div .gallery-container {
+  height: 1265px;
+  margin-top: 51px;
+}
+
+#tickets {
+  padding: 55px 0 60px;
+}
+
+div .tickets-container {
+  padding-top: 74px;
+  gap: 78px;
+  justify-content: inherit;
+  align-items: start;
+}
+
+div .tickets-image {
+  width: 700px;
+  height: 440px;
+  object-fit: cover;
+}
+
+form .fieldset-ticket_type {
+  display: none;
+}
+
+div .container-number {
+  width: 175px;
+  margin-top: 11px;
+  margin-bottom: 32px;
+}
+
+form .fieldset-amount {
+  align-items: start;
+}
+
+fieldset .amount-title {
+  margin-bottom: 32px;
+}
+
+fieldset .total-title {
+  margin-top: -7px;
+}
+
+fieldset .button-tickets {
+  margin-top: 69px;
+}
+
+fieldset input[type='number'] {
+  margin: 0 36px;
+}
+
+fieldset .total-between {
+  padding-right: 16px;
+}
+
+#contacts {
+  padding-top: 53px;
+  padding-bottom: 32px;
+}
+
+div .contacts-container {
+  margin-top: 44px;
+  padding: 30px 0 30px;
+}
+
+div .contacts-title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 119%;
+  padding-bottom: 11px;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+div .contacts-text {
+  font-size: 20px;
+  padding-bottom: 18px;
+}
+
+div .contacts-image {
+  width: 694px;
+  height: 454px;
+}
+
+div .footer-container {
+  padding: 53px 0 76px;
+}
+
+div .links-icon {
+  display: flex;
+  gap: 96px;
+  align-items: end;
+  padding-top: 11px;
+}
+
+div .nav-container {
+  column-count: 2;
+  column-gap: 105px;
+}
+
+div .footer-social_list {
+  padding-bottom: 27px;
+}
+
+div .footer-links_list_item {
+  padding-bottom: 27px;
+}
