@@ -172,8 +172,7 @@ div .video-container {
 
 div .video-main {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: 329px;
 }
 
 div .video-range {
